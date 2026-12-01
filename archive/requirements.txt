@@ -1,0 +1,16 @@
+# Core
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+pyarrow>=16
+pyreadr>=0.5        # read weather.rda without R; also writes .rds/.rda for the R handoff
+# Modeling
+scikit-learn>=1.5
+statsmodels>=0.14
+lightgbm>=4.3
+# Viz / notebooks
+matplotlib>=3.8
+seaborn>=0.13
+jupyterlab>=4.0
+ipykernel>=6.0
+nbconvert>=7.0

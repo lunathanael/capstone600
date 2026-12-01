@@ -1,0 +1,99 @@
+station,lat,lon,is_target,ident,name
+ABQ,35.04,-106.6089,True,KABQ,Albuquerque International Sunport
+AIY,39.36,-74.4561,False,US-11513,Atlantic City Municipal Bader Field
+ALB,42.7483,-73.8017,False,KALB,Albany International Airport
+AMA,35.2179,-101.7064,False,KAMA,Rick Husband Amarillo International Airport
+ATL,33.6367,-84.4281,True,KATL,Hartsfield Jackson Atlanta International Airport
+AUS,30.1975,-97.662,False,KAUS,Austin Bergstrom International Airport
+BFL,35.4336,-119.057,False,KBFL,Meadows Field
+BHM,33.5629,-86.7507,False,KBHM,Birmingham-Shuttlesworth International Airport
+BIS,46.7727,-100.7469,False,KBIS,Bismarck Municipal Airport
+BMG,39.146,-86.6167,False,KBMG,Monroe County Airport
+BNA,36.1245,-86.6782,False,KBNA,Nashville International Airport
+BOS,42.362,-71.0079,True,KBOS,Boston Logan International Airport
+BTR,30.5332,-91.1496,False,KBTR,Baton Rouge Metropolitan Airport
+BUF,42.9405,-78.7322,False,KBUF,Buffalo Niagara International Airport
+BWI,39.1754,-76.6683,False,KBWI,Baltimore/Washington International Thurgood Marshall Airport
+BZN,45.7789,-111.1537,False,KBZN,Bozeman Yellowstone International Airport
+CHA,35.0353,-85.2038,False,KCHA,Chattanooga Metropolitan Airport (Lovell Field)
+CHS,32.8962,-80.0382,False,KCHS,Charleston International Airport
+CLE,41.4117,-81.8498,False,KCLE,Cleveland Hopkins International Airport
+CLL,30.5886,-96.3638,False,KCLL,Easterwood Field
+CLT,35.214,-80.9431,False,KCLT,Charlotte Douglas International Airport
+CMI,40.0398,-88.2762,False,KCMI,University of Illinois Willard Airport
+COS,38.8058,-104.701,False,KCOS,Colorado Springs Airport
+CRW,38.3731,-81.5932,False,KCRW,Yeager Airport
+CVG,39.0488,-84.6678,False,KCVG,Cincinnati Northern Kentucky International Airport
+DEN,39.86,-104.6738,True,KDEN,Denver International Airport
+DFW,32.8968,-97.038,True,KDFW,Dallas Fort Worth International Airport
+DLH,46.8419,-92.1987,True,KDLH,Duluth International Airport
+DSM,41.534,-93.6567,False,KDSM,Des Moines International Airport
+DTW,42.2138,-83.3538,True,KDTW,Detroit Metropolitan Wayne County Airport
+EKO,40.8249,-115.792,False,KEKO,Elko Regional Airport
+ELP,31.8099,-106.3756,False,KELP,El Paso International Airport
+EUG,44.1246,-123.212,False,KEUG,Eugene Airport
+EYW,24.5561,-81.7596,True,KEYW,Key West International Airport
+FAR,46.9207,-96.8158,False,KFAR,Hector International Airport
+FLG,35.1398,-111.6698,False,KFLG,Flagstaff Pulliam Airport
+FLL,26.0726,-80.1527,False,KFLL,Fort Lauderdale Hollywood International Airport
+FNT,42.9693,-83.7434,False,KFNT,Bishop International Airport
+FOE,38.9509,-95.6636,False,KFOE,Topeka Regional Airport
+FSD,43.5855,-96.7412,False,KFSD,Sioux Falls Regional Airport
+GEG,47.6199,-117.534,False,KGEG,Spokane International Airport
+GJT,39.1267,-108.5294,False,KGJT,Grand Junction Regional Airport
+GNV,29.6901,-82.2718,False,KGNV,Gainesville Regional Airport
+GRB,44.4835,-88.1308,False,KGRB,Austin Straubel International Airport
+GRR,42.8808,-85.5228,False,KGRR,Gerald R. Ford International Airport
+HFD,41.7367,-72.6494,False,KHFD,Hartford Brainard Airport
+HOU,29.6453,-95.2768,False,KHOU,William P. Hobby Airport
+IAD,38.9445,-77.4558,True,KIAD,Washington Dulles International Airport
+ILG,39.6787,-75.6065,False,KILG,Wilmington Airport
+IND,39.7173,-86.2944,False,KIND,Indianapolis International Airport
+LAN,42.7776,-84.5857,True,KLAN,Capital Region International Airport
+LAS,36.0834,-115.1518,False,KLAS,Harry Reid International Airport
+LAX,33.9425,-118.408,True,KLAX,Los Angeles International Airport
+LCK,39.8138,-82.9278,False,KLCK,Rickenbacker International Airport
+LGA,40.7772,-73.8726,False,KLGA,LaGuardia Airport
+LIT,34.7292,-92.2236,False,KLIT,Bill & Hillary Clinton National Airport/Adams Field
+LNK,40.8449,-96.7618,False,KLNK,Lincoln Airport
+MAF,31.9425,-102.202,False,KMAF,Midland International Air and Space Port
+MCI,39.3017,-94.7139,False,KMCI,Kansas City International Airport
+MCO,28.4294,-81.309,False,KMCO,Orlando International Airport
+MEM,35.0438,-89.9763,False,KMEM,Frederick W. Smith International Airport
+MIA,25.796,-80.2898,False,KMIA,Miami International Airport
+MKE,42.9472,-87.8966,False,KMKE,General Mitchell International Airport
+MOB,30.6912,-88.2428,False,KMOB,Mobile Regional Airport
+MOT,48.258,-101.2791,False,KMOT,Minot International Airport
+MSN,43.1399,-89.3375,False,KMSN,Dane County Regional Truax Field
+MSP,44.8801,-93.2217,False,KMSP,Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field
+MYR,33.6797,-78.9283,False,KMYR,Myrtle Beach International Airport
+OAK,37.7201,-122.2212,False,KOAK,Oakland San Francisco Bay Airport
+OKC,35.3934,-97.5982,False,KOKC,OKC Will Rogers World Airport
+OLM,46.9694,-122.903,False,KOLM,Olympia Regional Airport
+OMA,41.3032,-95.8941,False,KOMA,Eppley Airfield
+ORD,41.9786,-87.9048,False,KORD,Chicago O'Hare International Airport
+PDX,45.5887,-122.598,False,KPDX,Portland International Airport
+PHL,39.8719,-75.2411,False,KPHL,Philadelphia International Airport
+PHX,33.4353,-112.0059,False,KPHX,Phoenix Sky Harbor International Airport
+PIT,40.4915,-80.2329,False,KPIT,Pittsburgh International Airport
+PVD,41.725,-71.4257,False,KPVD,Rhode Island T. F. Green International Airport
+RAP,44.0453,-103.057,False,KRAP,Rapid City Regional Airport
+RDU,35.8787,-78.7873,False,KRDU,Raleigh-Durham International Airport
+RFD,42.1954,-89.0972,False,KRFD,Chicago Rockford International Airport
+RIC,37.5052,-77.3197,False,KRIC,Richmond International Airport
+RNO,39.4991,-119.768,False,KRNO,Reno Tahoe International Airport
+SAN,32.7336,-117.19,False,KSAN,San Diego International Airport
+SAT,29.5337,-98.4698,False,KSAT,San Antonio International Airport
+SAV,32.1266,-81.2,False,KSAV,Savannah Hilton Head International Airport
+SDF,38.1706,-85.7351,False,KSDF,Louisville Muhammad Ali International Airport
+SEA,47.4479,-122.3103,True,KSEA,Seattle–Tacoma International Airport
+SFO,37.6198,-122.3748,True,KSFO,San Francisco International Airport
+SLC,40.7889,-111.9799,True,KSLC,Salt Lake City International Airport
+STL,38.7487,-90.37,False,KSTL,St. Louis Lambert International Airport
+SUX,42.3976,-96.3822,False,KSUX,Sioux Gateway Airport / Brigadier General Bud Day Field
+TLH,30.4012,-84.3543,False,KTLH,Tallahassee International Airport
+TTN,40.2767,-74.8135,False,KTTN,Trenton Mercer Airport
+TUL,36.1971,-95.8862,False,KTUL,Tulsa International Airport
+TUS,32.115,-110.9381,False,KTUS,Tucson International Airport
+TVC,44.7414,-85.5822,True,KTVC,Cherry Capital Airport
+UNV,40.8494,-77.8485,False,KUNV,State College Regional Airport
